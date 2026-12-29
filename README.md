@@ -1,8 +1,10 @@
 # Gira Shopping
 
-Jogo de shopping para Windows 10 em diante, feito para jogar de ouvido: som binaural de verdade, com fone de ouvido o mundo gira ao redor da cabeça, e fala pelo leitor de tela ativo, com a voz do Windows como reserva. São cinco missões, uma por departamento, num shopping grande para explorar andando, girando e escutando: fonte, lojas, escada rolante e a galinha solta pelo corredor. Todo objeto tem som próprio, do balcão do mercado às prateleiras, e o jogo fala seis idiomas: português, espanhol, inglês, francês, alemão e italiano, com a escolha na primeira abertura.
+Jogo de shopping para Windows 10 em diante, feito para jogar de ouvido: som binaural de verdade, com fone de ouvido o mundo gira ao redor da cabeça, e fala pelo leitor de tela ativo, com a voz do Windows como reserva. São dez missões, duas voltas pelos departamentos, num shopping grande para explorar andando, girando e escutando: fonte, lojas, escada rolante, a galinha e o cachorrinho soltos pelo pet shop e uma caixinha de música escondida entre as prateleiras. Todo objeto tem som próprio, do balcão do mercado às prateleiras, e o jogo fala seis idiomas: português, espanhol, inglês, francês, alemão e italiano, com a escolha na primeira abertura.
 
 No menu principal e na pausa, Configurações abre uma lista plana com tudo num lugar só: dificuldade, volume, modo de fala, idioma e atualização, e duas escolhas separadas, uma não mudando a outra: Setas para andar, entre duas setas, com esquerda e direita girando o corpo, e quatro setas, andando para norte, sul, oeste e leste em relação ao mapa; e Som binaural, ligado ou desligado, com panorâmico estéreo quando desligado. Cima e baixo escolhem o item, esquerda diminui, direita e Enter ajustam sem sair do item, e Esc salva e volta. O jogo já vem com duas setas e binaural ligado, como sempre foi.
+
+No menu principal, Escolher missão lista as dez missões: concluir uma abre a seguinte, missão concluída pode ser jogada de novo e missão bloqueada pede a resposta de quem é o autor do jogo, igual ao Arquivo Iris. Andar de lado pode ser com A e D, Q e E ou Ctrl com seta para a esquerda ou para a direita, como nos outros jogos.
 
 Idealizado por Maurício Silva. Organização e produção Meta Muse. Jogo produzido com inteligência artificial.
 
