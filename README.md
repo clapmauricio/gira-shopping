@@ -1,0 +1,13 @@
+# Gira Shopping
+
+Jogo de shopping para Windows 10 em diante, feito para jogar de ouvido: som binaural de verdade, com fone de ouvido o mundo gira ao redor da cabeça, e fala pelo leitor de tela ativo, com a voz do Windows como reserva. São cinco missões, uma por departamento, num shopping grande para explorar andando, girando e escutando: fonte, lojas, escada rolante e a galinha solta pelo corredor.
+
+Idealizado por Maurício Silva. Organização e produção Meta Muse. Jogo produzido com inteligência artificial.
+
+## Como baixar
+
+Na área de releases deste repositório fica o ZIP do jogo portátil. Não precisa de conta no GitHub para baixar. Baixe a versão mais recente, descompacte a pasta Gira Shopping e abra o arquivo GiraShopping.exe dentro dela. O manual do jogador, LEIA-ME.txt, fica na mesma pasta.
+
+## Atualização
+
+A partir da versão 1.1.0, o jogo verifica se existe versão nova neste repositório. Havendo versão nova, ele pergunta em menu Sim ou Não antes de atualizar; a verificação automática já vem marcada nas configurações. Aceitando, o atualizador baixa o ZIP da release, confere o tamanho e a assinatura SHA-256, troca os arquivos preservando a partida salva e as configurações, e reabre o jogo na versão nova. Se algo falhar no meio, ele desfaz a troca e a versão anterior continua funcionando. Quem está numa versão anterior à 1.1.0 instala o pacote completo uma última vez, copiando o arquivo gira-shopping-save.json da pasta antiga para a nova para manter o progresso.
