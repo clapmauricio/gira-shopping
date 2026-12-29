@@ -2,6 +2,8 @@
 
 Jogo de shopping para Windows 10 em diante, feito para jogar de ouvido: som binaural de verdade, com fone de ouvido o mundo gira ao redor da cabeça, e fala pelo leitor de tela ativo, com a voz do Windows como reserva. São cinco missões, uma por departamento, num shopping grande para explorar andando, girando e escutando: fonte, lojas, escada rolante e a galinha solta pelo corredor. Todo objeto tem som próprio, do balcão do mercado às prateleiras, e o jogo fala seis idiomas: português, espanhol, inglês, francês, alemão e italiano, com a escolha na primeira abertura.
 
+No menu principal e na pausa, duas escolhas separadas, uma não mudando a outra: Setas para andar, entre duas setas, com esquerda e direita girando o corpo, e quatro setas, andando para norte, sul, oeste e leste em relação ao mapa; e Som binaural, ligado ou desligado, com panorâmico estéreo quando desligado. O jogo já vem com duas setas e binaural ligado, como sempre foi.
+
 Idealizado por Maurício Silva. Organização e produção Meta Muse. Jogo produzido com inteligência artificial.
 
 ## Como baixar
@@ -10,4 +12,4 @@ Na área de releases deste repositório fica o ZIP do jogo portátil. Não preci
 
 ## Atualização
 
-A partir da versão 1.1.0, o jogo verifica se existe versão nova neste repositório. Havendo versão nova, ele pergunta em menu Sim ou Não antes de atualizar; a verificação automática já vem marcada nas configurações. Aceitando, o atualizador baixa o ZIP da release, confere o tamanho e a assinatura SHA-256, troca os arquivos preservando a partida salva e as configurações, e reabre o jogo na versão nova. Se algo falhar no meio, ele desfaz a troca e a versão anterior continua funcionando. Quem está numa versão anterior à 1.1.0 instala o pacote completo uma última vez, copiando o arquivo gira-shopping-save.json da pasta antiga para a nova para manter o progresso.
+A partir da versão 1.1.0, o jogo verifica se existe versão nova neste repositório. Havendo versão nova, ele pergunta em menu Sim ou Não antes de atualizar, abrindo no Não; a verificação automática já vem marcada nas configurações. Aceitando, o atualizador baixa o ZIP da release, confere o tamanho e a assinatura SHA-256, troca os arquivos preservando a partida salva e as configurações, e reabre o jogo na versão nova. Se algo falhar no meio, ele desfaz a troca e a versão anterior continua funcionando. Quem está numa versão anterior à 1.1.0 instala o pacote completo uma última vez, copiando o arquivo gira-shopping-save.json da pasta antiga para a nova para manter o progresso.
